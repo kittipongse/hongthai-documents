@@ -1,0 +1,6 @@
+*.rar
+*.zip
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
