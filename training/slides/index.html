@@ -1,0 +1,1451 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สไลด์อบรม Hongthai PMMS</title>
+  <link rel="stylesheet" href="vendor/reveal/reset.css">
+  <link rel="stylesheet" href="vendor/reveal/reveal.css">
+  <link rel="stylesheet" href="css/deck.css?v=gates5">
+</head>
+<body>
+  <div class="stage-bg" aria-hidden="true">
+    <div class="aurora a"></div>
+    <div class="aurora b"></div>
+    <canvas id="particles"></canvas>
+  </div>
+  <div class="reveal">
+    <div class="slides">
+<section data-transition="zoom">
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>เปิดหลักสูตร</span></div>
+      <div class="cover">
+        <div class="cover-copy">
+          <img class="logo rise" src="images/logo-hongthai.png" alt="">
+          <p class="kicker rise">หลักสูตรอบรมผู้ใช้งาน</p>
+          <h1 class="rise">Hongthai PMMS</h1>
+          <p class="muted rise">สอนตามคู่มือการใช้งาน ฉบับ 1.0 ครบ 54 หน้าจอ</p>
+        </div>
+      </div>
+    </section>
+<section class="shot-slide">
+      <p class="shot-label rise">เปิดหลักสูตร · หน้าจอที่ 3 · หน้าหลักแสดงภาพรวมระบบงาน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/03-dashboard.png" alt="หน้าจอที่ 3 หน้าหลักแสดงภาพรวมระบบงาน" data-preview-image="images/manual/03-dashboard.png"></figure>
+    </section>
+<section>
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>ก่อนเริ่ม</span></div>
+      <p class="kicker rise">ก่อนเริ่ม</p>
+      <h2 class="rise">วิธีใช้สไลด์ชุดนี้</h2>
+      <ul class="clean"><li><span class="num">1</span>กดลูกศรขวาเพื่อไปหน้าถัดไป และกด Esc เพื่อดูภาพรวม</li><li><span class="num">2</span>ขั้นใน Workshop จะเปิดทีละข้อ เมื่อกดลูกศรขวา</li><li><span class="num">3</span>หลังหน้าคำอธิบาย จะมีหน้าภาพหน้าจอจากคู่มือ เว้นขอบด้านละ 50 พิกเซล</li><li><span class="num">4</span>คลิกภาพเพื่อขยาย แล้วเทียบหมายเลขบนภาพกับคำอธิบายในคู่มือ</li></ul>
+    </section>
+<section>
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>ผู้เรียน</span></div>
+      <p class="kicker rise">ผู้เรียน</p>
+      <h2 class="rise">ใครต้องเรียนอะไร</h2>
+      <ul class="clean"><li><span class="num">1</span>กลุ่มแรก: ผู้จัดการและแอดมินไอที ต้องเข้าใจระบบทั้งหมด</li><li><span class="num">2</span>กลุ่มรอง: พนักงานแต่ละฝ่าย แยกตามประเภทงาน ไม่เกิน 10 คน</li><li><span class="num">3</span>สอนภาษาไทย แบบสาธิตแล้วลงมือทำ</li><li><span class="num">4</span>ใช้ระบบที่ใช้งานอยู่ โดยใช้ข้อมูลจำลองสำหรับอบรม</li></ul>
+    </section>
+<section>
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>ภาพรวม</span></div>
+      <p class="kicker rise">ภาพรวมตามคู่มือ</p>
+      <h2 class="rise">ลำดับงานหลักของโรงงานในระบบ</h2>
+      <div class="flow-wrap glass rise" style="padding:18px 8px 8px"><svg viewBox="0 0 1100 180" role="img" aria-label="ลำดับงาน 6 ขั้นตามคู่มือ"><line class="flow-line" x1="132" y1="78" x2="208" y2="78" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><line class="flow-line" x1="312" y1="78" x2="388" y2="78" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><line class="flow-line" x1="492" y1="78" x2="568" y2="78" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><line class="flow-line" x1="672" y1="78" x2="748" y2="78" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><line class="flow-line" x1="852" y1="78" x2="928" y2="78" stroke="#22d3ee" stroke-width="3" stroke-linecap="round"/><g class="flow-node" transform="translate(70 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">1</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">เตรียมข้อมูลหลัก</text></g><g class="flow-node" transform="translate(250 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">2</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">จัดซื้อและตรวจรับ</text></g><g class="flow-node" transform="translate(430 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">3</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">คลังวัตถุดิบหลังผ่าน QC</text></g><g class="flow-node" transform="translate(610 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">4</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">วางแผนการผลิต</text></g><g class="flow-node" transform="translate(790 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">5</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">ปฏิบัติการในห้องผลิต</text></g><g class="flow-node" transform="translate(970 78)"><circle r="28" fill="rgba(15,30,64,.9)" stroke="#67e8f9" stroke-width="2"/><text text-anchor="middle" y="6" fill="#e0f2fe" font-size="18" font-family="Leelawadee UI, Segoe UI, sans-serif">6</text><text text-anchor="middle" y="62" fill="#dbeafe" font-size="14" font-family="Leelawadee UI, Segoe UI, sans-serif">ปล่อยสินค้าและความปลอดภัย</text></g></svg></div>
+      <p class="flow-note rise">ลำดับนี้ตรงกับภาพรวมขั้นตอนการทำงานในคู่มือผู้ใช้งาน</p>
+    </section>
+<section class="gate-slide" id="gates-overview">
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>จุดห้ามข้าม</span></div>
+      <p class="kicker rise">SIX CRITICAL GATES</p>
+      <h2 class="rise">6 ด่านควบคุมที่ห้ามข้าม</h2>
+      <div class="gate-groups rise">
+        <span class="group-material">Material &amp; Inventory · ด่าน 01–03</span>
+        <span class="group-prod">Production · ด่าน 04–05</span>
+        <span class="group-qc">Quality Control · ด่าน 06</span>
+      </div>
+      <div class="gate-track">
+        <article class="gate-card" data-gate="1">
+          <i class="gate-link" aria-hidden="true"></i>
+          <b class="gate-no">01</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16h12v16H8zM28 16h12v16H28z"/><path d="M20 24h8"/><circle cx="24" cy="24" r="3"/></svg></span>
+          <h3>ผูกวัตถุดิบร้านค้า</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+        <article class="gate-card" data-gate="2">
+          <i class="gate-link" aria-hidden="true"></i>
+          <b class="gate-no">02</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6l14 6v10c0 10-6 16-14 20C16 38 10 32 10 22V12z"/><path d="M17 24l5 5 9-10"/></svg></span>
+          <h3>ผ่านกักกันก่อนเข้าสต็อก</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+        <article class="gate-card" data-gate="3">
+          <i class="gate-link" aria-hidden="true"></i>
+          <b class="gate-no">03</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 16l16-8 16 8-16 8z"/><path d="M8 16v16l16 8 16-8V16"/><path d="M24 24v16"/></svg></span>
+          <h3>สต็อกพอจึงบันทึกแผน</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+        <article class="gate-card gate-prod" data-gate="4">
+          <i class="gate-link" aria-hidden="true"></i>
+          <b class="gate-no">04</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="8" width="28" height="32" rx="3"/><path d="M16 18h16M16 24h16M16 30h10"/></svg></span>
+          <h3>เลือก Lot แล้วกดตกลง</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+        <article class="gate-card gate-prod" data-gate="5">
+          <i class="gate-link" aria-hidden="true"></i>
+          <b class="gate-no">05</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h14l8 8v28H14z"/><path d="M28 6v8h8"/><path d="M18 28h12M18 34h8"/></svg></span>
+          <h3>ปล่อย FG ต้องมี PDF</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+        <article class="gate-card gate-qc" data-gate="6">
+          <b class="gate-no">06</b>
+          <span class="gate-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="14"/><path d="M24 26l7-5M24 8v4M18 8h12"/></svg></span>
+          <h3>เครื่องเลยกำหนดห้ามวัด</h3>
+          <span class="gate-status">LOCKED</span>
+        </article>
+      </div>
+      <p class="gate-foot rise">แต่ละด่านต้องผ่านเงื่อนไขก่อน จึงไปขั้นถัดไปได้</p>
+    </section>
+<section class="gate-slide" id="gates-material">
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>Material &amp; Inventory</span></div>
+      <p class="kicker rise">GATES 01–03</p>
+      <h2 class="rise">วัตถุดิบและคลัง</h2>
+      <div class="gate-cols">
+        <article class="gate-panel">
+          <header><b>01</b><div><small>MATERIAL MAPPING</small><h3>ผูกวัตถุดิบร้านค้า</h3></div></header>
+          <p class="gate-rule">ร้านค้าต้องผูกวัตถุดิบก่อน จึงจะมีรายการนั้นในหน้าสร้างใบสั่งซื้อ</p>
+          <ol class="acr">
+            <li><span>ACTION</span>ผูกร้านค้ากับวัตถุดิบ</li>
+            <li><span>CONDITION</span>ร้านค้าต้องผูกวัตถุดิบก่อน</li>
+            <li><span>RESULT</span>จึงมีรายการนั้นในหน้าสร้างใบสั่งซื้อ</li>
+          </ol>
+          <div class="map-demo" aria-hidden="true">
+            <div class="map-node">ร้านค้า</div>
+            <div class="map-join">ผูกแล้ว</div>
+            <div class="map-node">วัตถุดิบ</div>
+            <div class="map-po is-open">หน้าสร้างใบสั่งซื้อ · มีรายการนั้น</div>
+            <div class="map-po is-shut">ยังไม่ผูก · ไม่มีรายการนั้น</div>
+          </div>
+        </article>
+        <article class="gate-panel">
+          <header><b>02</b><div><small>QUARANTINE CONTROL</small><h3>ผ่านกักกันก่อนเข้าสต็อก</h3></div></header>
+          <p class="gate-rule">สต็อกเพิ่มหลังผลกักกันเป็นผ่าน และหักจำนวนเก็บสุ่มตรวจแล้ว</p>
+          <ol class="acr">
+            <li><span>ACTION</span>ส่งผลตรวจกักกัน</li>
+            <li><span>CONDITION</span>ผลเป็นผ่าน และหักจำนวนเก็บสุ่มตรวจแล้ว</li>
+            <li><span>RESULT</span>สต็อกจึงเพิ่ม</li>
+          </ol>
+          <div class="qc-demo">
+            <div class="qc-step" data-qc="inspect">ตรวจกักกัน</div>
+            <div class="qc-step qc-pass" data-qc="pass">PASS · ผลผ่าน</div>
+            <div class="qc-step" data-qc="sample">หักจำนวนเก็บสุ่มตรวจ</div>
+            <div class="qc-step qc-stock" data-qc="stock">สต็อกเพิ่มตามยอดสุทธิ</div>
+          </div>
+        </article>
+        <article class="gate-panel">
+          <header><b>03</b><div><small>INVENTORY VALIDATION</small><h3>สต็อกพอจึงบันทึกแผน</h3></div></header>
+          <p class="gate-rule">ถ้าสต็อกไม่พอ หน้าต่างสร้างแผนจะแสดงยอดขาด และบันทึกไม่ได้</p>
+          <ol class="acr">
+            <li><span>ACTION</span>สร้างแผนการผลิต</li>
+            <li><span>CONDITION</span>สต็อกต้องพอ</li>
+            <li><span>RESULT</span>ถ้าไม่พอ จะแสดงยอดขาด และบันทึกไม่ได้</li>
+          </ol>
+          <div class="stock-demo is-short" id="stock-demo">
+            <p class="sim-label">ข้อมูลจำลองเพื่อสาธิต ไม่ใช่ยอดจริงในระบบ</p>
+            <div class="stock-meters">
+              <div><span>ต้องการ</span><strong><b data-count="need">100</b> KG</strong></div>
+              <div><span>คงเหลือ</span><strong><b data-count="have">80</b> KG</strong></div>
+              <div class="stock-short"><span>ยอดขาด</span><strong><b data-count="short">20</b> KG</strong></div>
+            </div>
+            <div class="stock-bar" aria-hidden="true"><i data-bar></i></div>
+            <p class="stock-alert" data-alert>สต็อกไม่พอ · บันทึกแผนไม่ได้</p>
+            <div class="stock-actions">
+              <button type="button" data-stock="short">สต็อกไม่พอ</button>
+              <button type="button" data-stock="enough">สต็อกพอ</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+<section class="gate-slide" id="gates-production">
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>Production &amp; Quality</span></div>
+      <p class="kicker rise">GATES 04–06</p>
+      <h2 class="rise">การผลิตและคุณภาพ</h2>
+      <div class="gate-cols">
+        <article class="gate-panel">
+          <header><b>04</b><div><small>PRODUCTION LOT</small><h3>เลือก Lot แล้วกดตกลง</h3></div></header>
+          <p class="gate-rule">ห้องผลิตต้องเลือก Lot แล้วกดตกลงทุกครั้ง</p>
+          <ol class="acr">
+            <li><span>ACTION</span>เลือก Lot ในห้องผลิต</li>
+            <li><span>CONDITION</span>ต้องกดตกลงทุกครั้ง</li>
+            <li><span>RESULT</span>ต้องเลือก Lot และกดตกลงทุกครั้ง</li>
+          </ol>
+          <div class="lot-demo" id="lot-demo">
+            <p class="sim-label">ภาพสาธิต ไม่ใช่หน้าจอจริง</p>
+            <div class="lot-select" data-lot-select role="button" tabindex="0">ยังไม่เลือก Lot</div>
+            <button type="button" class="lot-ok" data-lot-ok>ตกลง</button>
+            <p class="lot-state" data-lot-state>ยังไม่กดตกลง</p>
+            <button type="button" class="lot-play" data-lot-play>สาธิตเลือก Lot แล้วกดตกลง</button>
+          </div>
+        </article>
+        <article class="gate-panel">
+          <header><b>05</b><div><small>FINISHED GOODS RELEASE</small><h3>ปล่อย FG ต้องมี PDF</h3></div></header>
+          <p class="gate-rule">ปล่อย FG ต้องแนบไฟล์ PDF</p>
+          <ol class="acr">
+            <li><span>ACTION</span>บันทึกยอดปล่อย FG</li>
+            <li><span>CONDITION</span>ต้องแนบไฟล์ PDF</li>
+            <li><span>RESULT</span>ถ้ายังไม่แนบ จะบันทึกไม่ได้</li>
+          </ol>
+          <div class="pdf-demo" id="pdf-demo">
+            <p class="sim-label">ภาพสาธิต ไม่ใช่หน้าจอจริง</p>
+            <div class="pdf-fields"><span>จำนวน FG จริง</span><span>จำนวนของเสีย</span></div>
+            <div class="pdf-file" data-pdf-file>ต้องแนบไฟล์ PDF</div>
+            <p class="pdf-state" data-pdf-state>ยังไม่แนบ PDF · บันทึกไม่ได้</p>
+          </div>
+        </article>
+        <article class="gate-panel">
+          <header><b>06</b><div><small>CALIBRATION CONTROL</small><h3>เครื่องเลยกำหนดห้ามวัด</h3></div></header>
+          <p class="gate-rule">เครื่องที่เลยกำหนดสอบเทียบ ห้ามนำไปวัดค่าสำคัญ</p>
+          <ol class="acr">
+            <li><span>ACTION</span>เลือกเครื่องไปวัดค่าสำคัญ</li>
+            <li><span>CONDITION</span>เครื่องต้องไม่เลยกำหนดสอบเทียบ</li>
+            <li><span>RESULT</span>ถ้าเลยกำหนด ห้ามนำไปวัดค่าสำคัญ</li>
+          </ol>
+          <div class="cal-demo">
+            <p class="sim-label">ภาพสาธิต ไม่ใช่สถานะเครื่องจริง</p>
+            <div class="cal-card is-pass"><span>สอบเทียบยังไม่หมดอายุ</span><b>PASS</b><small>สถานะสอบเทียบยังไม่เลยกำหนด</small></div>
+            <div class="cal-card is-block"><span>เลยกำหนด</span><b>BLOCKED</b><small>ห้ามนำไปวัดค่าสำคัญ</small></div>
+          </div>
+        </article>
+      </div>
+    </section>
+<section>
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>สารบัญ</span></div>
+      <p class="kicker rise">สารบัญ</p>
+      <h2 class="rise">17 บท จากง่ายไปยาก</h2>
+      <div class="agenda rise"><div>บทที่ 1  เข้าสู่ระบบและดูแลบัญชี</div><div>บทที่ 2  หน้าหลัก เมนู และการหาหน้าจอ</div><div>บทที่ 3  อ่านสถานะจากหน้าจอ</div><div>บทที่ 4  บันทึกงานขั้นตอนเดียว</div><div>บทที่ 5  ค้นหาทะเบียนที่ใช้ทำงานต่อ</div><div>บทที่ 6  ร้านค้า ใบสั่งซื้อ และการตรวจรับ</div><div>บทที่ 7  ข้อทดสอบ กักกัน และรับเข้าคลัง</div><div>บทที่ 8  เครื่องจักร PM สอบเทียบ และแจ้งซ่อม</div><div>บทที่ 9  ตรวจสต็อกก่อนวางแผนผลิต</div><div>บทที่ 10  สูตร ส่วนประกอบ และลำดับห้องผลิต</div><div>บทที่ 11  สร้างแผน จองวัตถุดิบ และส่งอนุมัติ</div><div>บทที่ 12  ห้องผลิต eBR และปิดงานในห้อง</div><div>บทที่ 13  อนุมัติแผน และแจ้งยกเลิก</div><div>บทที่ 14  ระบบเอกสารและการอนุมัติ</div><div>บทที่ 15  ปล่อย FG และความปลอดภัยผลิตภัณฑ์</div><div>บทที่ 16  สิทธิ์ผู้ใช้และบันทึกการใช้งาน</div><div>บทที่ 17  Workshop รวม 1 Lot ข้ามแผนก</div></div>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 1</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 1</p>
+            <div class="chapter-no rise">01</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">เข้าสู่ระบบและดูแลบัญชี</h1>
+            <p class="muted rise">ทุกคน · หน้าจอ 1, 2, 53, 54</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 1</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">เข้าสู่ระบบและดูแลบัญชี</h2>
+              <div class="pills rise"><span class="pill">ทุกคน</span><span class="pill">หน้าจอ 1, 2, 53, 54</span></div>
+              <p class="rise">เข้าสู่ระบบด้วยช่อง User และ Password เปลี่ยนรหัสผ่านครบ 5 เงื่อนไข สลับภาษา และออกจากระบบได้</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 1 · หน้าจอที่ 1 · หน้าจอเข้าสู่ระบบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/01-login.png" alt="หน้าจอที่ 1 หน้าจอเข้าสู่ระบบ" data-preview-image="images/manual/01-login.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 1 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เข้าสู่ระบบที่หน้าจอที่ 1 แล้วเปิดเมนูโปรไฟล์เพื่อเปลี่ยนรหัสผ่านที่หน้าจอที่ 53</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>เข้าสู่ระบบด้วยช่อง User และ Password เปลี่ยนรหัสผ่านครบ 5 เงื่อนไข สลับภาษา และออกจากระบบได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 1 · สาธิต · หน้าจอที่ 53 · เปลี่ยนรหัสผ่านส่วนตัว · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m09-01-change-password.png" alt="หน้าจอที่ 53 เปลี่ยนรหัสผ่านส่วนตัว" data-preview-image="images/manual/m09-01-change-password.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 1 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>กรอก User และ Password แล้วกด Sign In</li><li class="fragment fade-up"><span class="num">2</span>เปลี่ยนรหัสผ่านให้รายการตรวจสอบทั้ง 5 ข้อผ่านครบ</li><li class="fragment fade-up"><span class="num">3</span>สลับภาษาด้วยปุ่ม TH และ EN</li><li class="fragment fade-up"><span class="num">4</span>ออกจากระบบจากเมนูโปรไฟล์ แล้วเข้าใหม่ด้วยรหัสใหม่</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 1 · Workshop · หน้าจอที่ 54 · สลับภาษาและเมนูโปรไฟล์ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m09-02-language-theme.png" alt="หน้าจอที่ 54 สลับภาษาและเมนูโปรไฟล์" data-preview-image="images/manual/m09-02-language-theme.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 1 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>เข้าสู่ระบบด้วยรหัสใหม่ได้ และออกจากระบบก่อนลุกจากเครื่อง</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>รหัสผ่านต้องยาวอย่างน้อย 8 ตัว มีตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก ตัวเลข และอักขระพิเศษ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 1 · ตรวจผล · หน้าจอที่ 1 · หน้าจอเข้าสู่ระบบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/01-login.png" alt="หน้าจอที่ 1 หน้าจอเข้าสู่ระบบ" data-preview-image="images/manual/01-login.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 2</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 2</p>
+            <div class="chapter-no rise">02</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">หน้าหลัก เมนู และการหาหน้าจอ</h1>
+            <p class="muted rise">ทุกคน · หน้าจอ 3, 4</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 2</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">หน้าหลัก เมนู และการหาหน้าจอ</h2>
+              <div class="pills rise"><span class="pill">ทุกคน</span><span class="pill">หน้าจอ 3, 4</span></div>
+              <p class="rise">เปิดงานจากการ์ดบนหน้าหลักหรือเมนูด้านข้างได้ และกลับหน้าหลักด้วยคำว่า Hongthai Dashboard</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 2 · หน้าจอที่ 3 · หน้าหลักแสดงภาพรวมระบบงาน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/03-dashboard.png" alt="หน้าจอที่ 3 หน้าหลักแสดงภาพรวมระบบงาน" data-preview-image="images/manual/03-dashboard.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 2 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เปิดแผนการผลิตประจำวันจากการ์ดบนหน้าหลัก แล้วกดปุ่มสามขีดเพื่อพับเมนู</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>เปิดงานจากการ์ดบนหน้าหลักหรือเมนูด้านข้างได้ และกลับหน้าหลักด้วยคำว่า Hongthai Dashboard</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 2 · สาธิต · หน้าจอที่ 4 · แถบเมนูด้านข้างและแถบนำทางด้านบน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/04-sidebar-topbar.png" alt="หน้าจอที่ 4 แถบเมนูด้านข้างและแถบนำทางด้านบน" data-preview-image="images/manual/04-sidebar-topbar.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 2 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>เปิด 3 หน้าจอจากคนละการ์ดบนหน้าหลัก</li><li class="fragment fade-up"><span class="num">2</span>เปิดหน้าจอเดิมจากเมนูด้านข้าง</li><li class="fragment fade-up"><span class="num">3</span>กดปุ่มสามขีดเพื่อพับเมนู แล้วเปิดกลับ</li><li class="fragment fade-up"><span class="num">4</span>เทียบการ์ดของตนกับเพื่อน แล้วบอกว่าทำไมจึงไม่เหมือนกัน</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 2 · Workshop · หน้าจอที่ 3 · หน้าหลักแสดงภาพรวมระบบงาน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/03-dashboard.png" alt="หน้าจอที่ 3 หน้าหลักแสดงภาพรวมระบบงาน" data-preview-image="images/manual/03-dashboard.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 2 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>เปิดหน้าที่ได้รับมอบหมายได้ และกลับหน้าหลักได้</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>การ์ดเชื่อมต่อ IoT / SCADA กดเปิดหน้าไม่ได้ ให้ไปที่ระบบติดตามสภาพแวดล้อม แล้วเลือกอุณหภูมิและความชื้น</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 2 · ตรวจผล · หน้าจอที่ 4 · แถบเมนูด้านข้างและแถบนำทางด้านบน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/04-sidebar-topbar.png" alt="หน้าจอที่ 4 แถบเมนูด้านข้างและแถบนำทางด้านบน" data-preview-image="images/manual/04-sidebar-topbar.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 3</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 3</p>
+            <div class="chapter-no rise">03</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">อ่านสถานะจากหน้าจอ</h1>
+            <p class="muted rise">ทุกคน · หน้าจอ 29, 44, 45</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 3</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">อ่านสถานะจากหน้าจอ</h2>
+              <div class="pills rise"><span class="pill">ทุกคน</span><span class="pill">หน้าจอ 29, 44, 45</span></div>
+              <p class="rise">อ่านยอดคงคลัง สถานะแจ้งซ่อม และสถานะเซนเซอร์ได้</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 3 · หน้าจอที่ 29 · สต็อกวัตถุดิบคงคลัง · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-03-wh-stock.png" alt="หน้าจอที่ 29 สต็อกวัตถุดิบคงคลัง" data-preview-image="images/manual/m04-03-wh-stock.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 3 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>ค้นหาวัตถุดิบในหน้าสต็อก เปิดรายงานคงคลัง แล้วเปิดกราฟอุณหภูมิย้อนหลัง</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>อ่านยอดคงคลัง สถานะแจ้งซ่อม และสถานะเซนเซอร์ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 3 · สาธิต · หน้าจอที่ 45 · กราฟอุณหภูมิและความชื้นย้อนหลัง · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m07-01-room-monitoring-history.png" alt="หน้าจอที่ 45 กราฟอุณหภูมิและความชื้นย้อนหลัง" data-preview-image="images/manual/m07-01-room-monitoring-history.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 3 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>ค้นหายอดคงเหลือของวัตถุดิบที่กำหนด</li><li class="fragment fade-up"><span class="num">2</span>เปิดรายงานคงคลัง แล้วแยกรายการ IN กับ OUT</li><li class="fragment fade-up"><span class="num">3</span>หาใบแจ้งซ่อมที่สถานะรอดำเนินการ</li><li class="fragment fade-up"><span class="num">4</span>หาเซนเซอร์ OFFLINE แล้วอ่านเวลา LAST UPDATE</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 3 · Workshop · หน้าจอที่ 45 · ระบบติดตามอุณหภูมิและความชื้น · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m07-01-room-monitoring.png" alt="หน้าจอที่ 45 ระบบติดตามอุณหภูมิและความชื้น" data-preview-image="images/manual/m07-01-room-monitoring.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 3 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>อ่านค่าได้ถูกต้อง และบอกได้ว่าค่า OFFLINE เป็นค่าล่าสุดก่อนขาดการเชื่อมต่อ</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ยอดสต็อกยังไม่เพิ่มทันทีหลังยืนยันรับสินค้า เพราะต้องผ่านกักกันและผลตรวจผ่านก่อน</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 3 · ตรวจผล · หน้าจอที่ 44 · รายการแจ้งซ่อมเครื่องจักร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-04-repair-request.png" alt="หน้าจอที่ 44 รายการแจ้งซ่อมเครื่องจักร" data-preview-image="images/manual/m06-04-repair-request.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 4</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 4</p>
+            <div class="chapter-no rise">04</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">บันทึกงานขั้นตอนเดียว</h1>
+            <p class="muted rise">ทุกคน · หน้าจอ 15, 19, 44</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 4</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">บันทึกงานขั้นตอนเดียว</h2>
+              <div class="pills rise"><span class="pill">ทุกคน</span><span class="pill">หน้าจอ 15, 19, 44</span></div>
+              <p class="rise">แจ้งซ่อมและบันทึกแบบฟอร์มได้ และรู้ว่าข้อมูลของเมื่อวานแก้ในหน้าจอที่ 15 ไม่ได้</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 4 · หน้าจอที่ 19 · บันทึกข้อมูลเอกสารตามรอบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-08-audit-entry.png" alt="หน้าจอที่ 19 บันทึกข้อมูลเอกสารตามรอบ" data-preview-image="images/manual/m02-08-audit-entry.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 4 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>กดแจ้งซ่อม 1 รายการ และกดใช้งานแบบฟอร์มของวันนี้ 1 รายการ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>แจ้งซ่อมและบันทึกแบบฟอร์มได้ และรู้ว่าข้อมูลของเมื่อวานแก้ในหน้าจอที่ 15 ไม่ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 4 · สาธิต · หน้าจอที่ 44 · รายการแจ้งซ่อมเครื่องจักร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-04-repair-request.png" alt="หน้าจอที่ 44 รายการแจ้งซ่อมเครื่องจักร" data-preview-image="images/manual/m06-04-repair-request.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 4 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>กดแจ้งซ่อม เลือกเครื่อง และระบุอาการ</li><li class="fragment fade-up"><span class="num">2</span>กดใช้งานแบบฟอร์มของห้องตน จนสถานะเป็นครบถ้วน</li><li class="fragment fade-up"><span class="num">3</span>เปิดข้อมูลที่บันทึกจากฟอร์ม แล้วอธิบายว่าทำไมรายการวันก่อนจึงไม่มีปุ่มแก้ไข</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 4 · Workshop · หน้าจอที่ 15 · ข้อมูลที่บันทึกจากฟอร์ม · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-04-entry-data.png" alt="หน้าจอที่ 15 ข้อมูลที่บันทึกจากฟอร์ม" data-preview-image="images/manual/m02-04-entry-data.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 4 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>มีรายการใหม่บนหน้าจอ และไม่แก้ข้อมูลย้อนหลังด้วยวิธีที่ระบบไม่อนุญาต</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าสถานะแบบฟอร์มยังขึ้นว่ายังไม่ครบ อย่าเพิ่งกดขออนุมัติ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 4 · ตรวจผล · หน้าจอที่ 19 · บันทึกข้อมูลเอกสารตามรอบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-08-audit-entry.png" alt="หน้าจอที่ 19 บันทึกข้อมูลเอกสารตามรอบ" data-preview-image="images/manual/m02-08-audit-entry.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 5</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 5</p>
+            <div class="chapter-no rise">05</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ค้นหาทะเบียนที่ใช้ทำงานต่อ</h1>
+            <p class="muted rise">ทุกคนดูได้ สายที่รับผิดชอบเป็นผู้เพิ่มรายการฝึก · หน้าจอ 21, 27, 28, 41</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 5</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ค้นหาทะเบียนที่ใช้ทำงานต่อ</h2>
+              <div class="pills rise"><span class="pill">ทุกคนดูได้ สายที่รับผิดชอบเป็นผู้เพิ่มรายการฝึก</span><span class="pill">หน้าจอ 21, 27, 28, 41</span></div>
+              <p class="rise">ค้นหาวัตถุดิบ สินค้า ร้านค้า และเครื่องจักรได้</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 5 · หน้าจอที่ 27 · ทะเบียนวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-01-material.png" alt="หน้าจอที่ 27 ทะเบียนวัตถุดิบ" data-preview-image="images/manual/m04-01-material.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 5 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>ค้นหารหัสวัตถุดิบในทะเบียนวัตถุดิบ แล้วเปิดดูว่ามี Spec หรือยัง</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ค้นหาวัตถุดิบ สินค้า ร้านค้า และเครื่องจักรได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 5 · สาธิต · หน้าจอที่ 27 · ทะเบียนวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-01-material.png" alt="หน้าจอที่ 27 ทะเบียนวัตถุดิบ" data-preview-image="images/manual/m04-01-material.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 5 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>ค้นหาวัตถุดิบ 2 รหัส</li><li class="fragment fade-up"><span class="num">2</span>ค้นหาสินค้า แล้วดูสต็อกและน้ำหนักซีล</li><li class="fragment fade-up"><span class="num">3</span>เปิดร้านค้า แล้วดูว่าผูกวัตถุดิบด้วยปุ่มเพิ่มวัตถุดิบแล้วหรือยัง</li><li class="fragment fade-up"><span class="num">4</span>ค้นหาเครื่องจักร แล้วดูว่าติ๊กต้องสอบเทียบหรือไม่</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 5 · Workshop · หน้าจอที่ 21 · หน้าต่างขึ้นทะเบียนร้านค้า · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-01-vendor-dialog.png" alt="หน้าจอที่ 21 หน้าต่างขึ้นทะเบียนร้านค้า" data-preview-image="images/manual/m03-01-vendor-dialog.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 5 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>หาเจอครบ 4 ทะเบียน และบอกได้ว่างานใดต้องใช้ทะเบียนนั้นก่อน</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ร้านค้าที่ยังไม่ผูกวัตถุดิบ จะไม่มีรายการนั้นให้เลือกในหน้าสร้างใบสั่งซื้อ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 5 · ตรวจผล · หน้าจอที่ 28 · ทะเบียนสินค้าสำเร็จรูป · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-02-product.png" alt="หน้าจอที่ 28 ทะเบียนสินค้าสำเร็จรูป" data-preview-image="images/manual/m04-02-product.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 6</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 6</p>
+            <div class="chapter-no rise">06</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ร้านค้า ใบสั่งซื้อ และการตรวจรับ</h1>
+            <p class="muted rise">จัดซื้อ และผู้รับของ · หน้าจอ 21, 22, 23, 24</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 6</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ร้านค้า ใบสั่งซื้อ และการตรวจรับ</h2>
+              <div class="pills rise"><span class="pill">จัดซื้อ และผู้รับของ</span><span class="pill">หน้าจอ 21, 22, 23, 24</span></div>
+              <p class="rise">ผูกวัตถุดิบกับร้านค้า สร้างใบสั่งซื้อ และยืนยันรับสินค้าได้</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 6 · หน้าจอที่ 23 · สร้างใบสั่งซื้อ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-03-purchase-order.png" alt="หน้าจอที่ 23 สร้างใบสั่งซื้อ" data-preview-image="images/manual/m03-03-purchase-order.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 6 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>สร้างใบสั่งซื้อ 1 ใบจากร้านค้าที่มีวัตถุดิบผูกแล้ว แล้วกดส่งข้อมูลใบสั่งซื้อ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ผูกวัตถุดิบกับร้านค้า สร้างใบสั่งซื้อ และยืนยันรับสินค้าได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 6 · สาธิต · หน้าจอที่ 23 · สร้างใบสั่งซื้อ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-03-purchase-order.png" alt="หน้าจอที่ 23 สร้างใบสั่งซื้อ" data-preview-image="images/manual/m03-03-purchase-order.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 6 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>เปิดร้านค้าฝึก แล้วเพิ่มวัตถุดิบที่ยังไม่ได้ผูก</li><li class="fragment fade-up"><span class="num">2</span>สร้างใบสั่งซื้อ 2 รายการ แล้วกดส่งข้อมูลใบสั่งซื้อ</li><li class="fragment fade-up"><span class="num">3</span>กดแสดงรายงานเพื่อเปิดเอกสารใบสั่งซื้อ</li><li class="fragment fade-up"><span class="num">4</span>ผู้รับของยืนยันรับสินค้าในรายการใบสั่งซื้อ</li><li class="fragment fade-up"><span class="num">5</span>ประเมินร้านค้าทั้ง 4 ด้าน แล้วดูคะแนนดาว</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 6 · Workshop · หน้าจอที่ 21 · หน้าต่างขึ้นทะเบียนร้านค้า · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-01-vendor-dialog.png" alt="หน้าจอที่ 21 หน้าต่างขึ้นทะเบียนร้านค้า" data-preview-image="images/manual/m03-01-vendor-dialog.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 6 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>มีเลขที่ใบสั่งซื้อ และสถานะเป็นรับสินค้าแล้ว</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ยืนยันรับสินค้าแล้วยังไม่ใช่ยอดพร้อมใช้ ต้องนำรายการเข้ากักกันต่อ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 6 · ตรวจผล · หน้าจอที่ 24 · ยืนยันรับสินค้า · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-04-po-list-verify.png" alt="หน้าจอที่ 24 ยืนยันรับสินค้า" data-preview-image="images/manual/m03-04-po-list-verify.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 7</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 7</p>
+            <div class="chapter-no rise">07</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ข้อทดสอบ กักกัน และรับเข้าคลัง</h1>
+            <p class="muted rise">คลัง และ QA/QC · หน้าจอ 25, 26, 29, 30</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 7</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ข้อทดสอบ กักกัน และรับเข้าคลัง</h2>
+              <div class="pills rise"><span class="pill">คลัง และ QA/QC</span><span class="pill">หน้าจอ 25, 26, 29, 30</span></div>
+              <p class="rise">นำของเข้ากักกัน บันทึกผลตรวจ และเห็นยอดเข้าคลังหลังผลผ่าน</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 7 · หน้าจอที่ 30 · กักกันวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-04-quarantine.png" alt="หน้าจอที่ 30 กักกันวัตถุดิบ" data-preview-image="images/manual/m04-04-quarantine.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 7 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>กดเพิ่มรายการกักกัน ระบุยอดเก็บสุ่มตรวจ แล้วให้ QC กดผลเป็นผ่าน</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>นำของเข้ากักกัน บันทึกผลตรวจ และเห็นยอดเข้าคลังหลังผลผ่าน</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 7 · สาธิต · หน้าจอที่ 30 · กักกันวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-04-quarantine.png" alt="หน้าจอที่ 30 กักกันวัตถุดิบ" data-preview-image="images/manual/m04-04-quarantine.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 7 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>ตรวจว่าวัตถุดิบมีข้อทดสอบในหน้าจอที่ 26 แล้วหรือยัง</li><li class="fragment fade-up"><span class="num">2</span>นำใบสั่งซื้อเข้ากักกัน และระบุจำนวนเก็บสุ่มตรวจ</li><li class="fragment fade-up"><span class="num">3</span>QC กรอกผล แนบไฟล์ PDF แล้วกดผ่าน</li><li class="fragment fade-up"><span class="num">4</span>กดสรุปผล แล้วเทียบยอดกับหน้าสต็อก</li><li class="fragment fade-up"><span class="num">5</span>ทำอีกรายการให้ไม่ผ่าน แล้วตรวจว่ายอดไม่เข้าคลัง</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 7 · Workshop · หน้าจอที่ 26 · กำหนดข้อทดสอบในวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m03-06-material-inspections.png" alt="หน้าจอที่ 26 กำหนดข้อทดสอบในวัตถุดิบ" data-preview-image="images/manual/m03-06-material-inspections.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 7 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>อธิบายได้ว่ายอดเข้าคลังเท่ากับจำนวนกักกันลบจำนวนเก็บสุ่มตรวจ</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าวัตถุดิบยังไม่มีข้อทดสอบ หน้าต่างตรวจกักกันจะไม่มีหัวข้อให้กรอก</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 7 · ตรวจผล · หน้าจอที่ 30 · สรุปผลกักกัน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-04-quarantine-summary.png" alt="หน้าจอที่ 30 สรุปผลกักกัน" data-preview-image="images/manual/m04-04-quarantine-summary.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 8</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 8</p>
+            <div class="chapter-no rise">08</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">เครื่องจักร PM สอบเทียบ และแจ้งซ่อม</h1>
+            <p class="muted rise">ซ่อมบำรุง ผลิต และ QA · หน้าจอ 41, 42, 43, 44</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 8</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">เครื่องจักร PM สอบเทียบ และแจ้งซ่อม</h2>
+              <div class="pills rise"><span class="pill">ซ่อมบำรุง ผลิต และ QA</span><span class="pill">หน้าจอ 41, 42, 43, 44</span></div>
+              <p class="rise">ขึ้นทะเบียนเครื่อง แนบเอกสาร PM อัปเดตวันสอบเทียบ และปิดงานแจ้งซ่อม</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 8 · หน้าจอที่ 43 · ตารางสอบเทียบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-03-calibration-schedule.png" alt="หน้าจอที่ 43 ตารางสอบเทียบ" data-preview-image="images/manual/m06-03-calibration-schedule.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 8 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>หาเครื่องที่ขึ้นว่าเลยกำหนด แล้วแก้รอบสอบเทียบครั้งถัดไปพร้อมอัปโหลดใบรับรอง PDF</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ขึ้นทะเบียนเครื่อง แนบเอกสาร PM อัปเดตวันสอบเทียบ และปิดงานแจ้งซ่อม</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 8 · สาธิต · หน้าจอที่ 43 · ตารางสอบเทียบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-03-calibration-schedule.png" alt="หน้าจอที่ 43 ตารางสอบเทียบ" data-preview-image="images/manual/m06-03-calibration-schedule.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 8 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>เพิ่มเครื่องฝึก และติ๊กว่าต้องสอบเทียบ</li><li class="fragment fade-up"><span class="num">2</span>ตรวจว่าเครื่องไปปรากฏในตารางสอบเทียบ</li><li class="fragment fade-up"><span class="num">3</span>อัปโหลดเอกสาร PM ตามวันที่ปฏิบัติงาน</li><li class="fragment fade-up"><span class="num">4</span>อัปเดตเครื่องที่เลยกำหนดด้วยวันครั้งถัดไปและไฟล์ใบรับรอง</li><li class="fragment fade-up"><span class="num">5</span>เปลี่ยนสถานะใบแจ้งซ่อมเป็นเสร็จสิ้น</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 8 · Workshop · หน้าจอที่ 41 · ทะเบียนเครื่องจักร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-01-equipment-register.png" alt="หน้าจอที่ 41 ทะเบียนเครื่องจักร" data-preview-image="images/manual/m06-01-equipment-register.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 8 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>สถานะเลยกำหนดหายไป และใบแจ้งซ่อมเป็นเสร็จสิ้น</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>เครื่องที่ยังขึ้นว่าเลยกำหนด ห้ามนำไปวัดค่าสำคัญ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 8 · ตรวจผล · หน้าจอที่ 44 · รายการแจ้งซ่อมเครื่องจักร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m06-04-repair-request.png" alt="หน้าจอที่ 44 รายการแจ้งซ่อมเครื่องจักร" data-preview-image="images/manual/m06-04-repair-request.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 9</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 9</p>
+            <div class="chapter-no rise">09</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ตรวจสต็อกก่อนวางแผนผลิต</h1>
+            <p class="muted rise">คลัง และผู้วางแผน · หน้าจอ 29, 30</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 9</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ตรวจสต็อกก่อนวางแผนผลิต</h2>
+              <div class="pills rise"><span class="pill">คลัง และผู้วางแผน</span><span class="pill">หน้าจอ 29, 30</span></div>
+              <p class="rise">บอกได้ว่ายอดคงเหลือพอสำหรับแผนหรือไม่</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 9 · หน้าจอที่ 29 · สต็อกวัตถุดิบคงคลัง · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-03-wh-stock.png" alt="หน้าจอที่ 29 สต็อกวัตถุดิบคงคลัง" data-preview-image="images/manual/m04-03-wh-stock.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 9 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เทียบยอดคงเหลือในหน้าสต็อกกับรายการที่แผนจะต้องใช้</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>บอกได้ว่ายอดคงเหลือพอสำหรับแผนหรือไม่</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 9 · สาธิต · หน้าจอที่ 29 · สต็อกวัตถุดิบคงคลัง · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-03-wh-stock.png" alt="หน้าจอที่ 29 สต็อกวัตถุดิบคงคลัง" data-preview-image="images/manual/m04-03-wh-stock.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 9 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>เปิดสต็อกของวัตถุดิบที่เพิ่งผ่านกักกัน</li><li class="fragment fade-up"><span class="num">2</span>เปิดรายงานคงคลัง แล้วชี้รายการรับเข้าล่าสุด</li><li class="fragment fade-up"><span class="num">3</span>ตรวจว่าสูตรที่กำหนดมีของพอหรือขาด</li><li class="fragment fade-up"><span class="num">4</span>ถ้าขาด ให้บอกว่าต้องกลับไปกักกันหรือรับเข้าคลัง</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 9 · Workshop · หน้าจอที่ 30 · สรุปผลกักกัน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-04-quarantine-summary.png" alt="หน้าจอที่ 30 สรุปผลกักกัน" data-preview-image="images/manual/m04-04-quarantine-summary.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 9 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>บอกได้ว่าจะสร้างแผนได้หรือยัง โดยดูจากยอดคงเหลือ</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าสต็อกไม่พอ หน้าต่างสร้างแผนจะแสดงยอดขาดสีแดง และบันทึกแผนไม่ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 9 · ตรวจผล · หน้าจอที่ 29 · สต็อกวัตถุดิบคงคลัง · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-03-wh-stock.png" alt="หน้าจอที่ 29 สต็อกวัตถุดิบคงคลัง" data-preview-image="images/manual/m04-03-wh-stock.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 10</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 10</p>
+            <div class="chapter-no rise">10</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">สูตร ส่วนประกอบ และลำดับห้องผลิต</h1>
+            <p class="muted rise">ผลิต และผู้ดูแลสูตร · หน้าจอ 34, 35, 36, 37</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 10</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">สูตร ส่วนประกอบ และลำดับห้องผลิต</h2>
+              <div class="pills rise"><span class="pill">ผลิต และผู้ดูแลสูตร</span><span class="pill">หน้าจอ 34, 35, 36, 37</span></div>
+              <p class="rise">ดูส่วนประกอบ สร้างสูตรตาม Factor และตรวจลำดับห้อง</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 10 · หน้าจอที่ 36 · สร้างและแก้ไขสูตรการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-06-formula-form.png" alt="หน้าจอที่ 36 สร้างและแก้ไขสูตรการผลิต" data-preview-image="images/manual/m05-06-formula-form.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 10 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เลือกผลิตภัณฑ์ ตั้ง Factor แล้วให้ระบบคำนวณน้ำหนักในตารางสูตร</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ดูส่วนประกอบ สร้างสูตรตาม Factor และตรวจลำดับห้อง</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 10 · สาธิต · หน้าจอที่ 36 · สร้างและแก้ไขสูตรการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-06-formula-form.png" alt="หน้าจอที่ 36 สร้างและแก้ไขสูตรการผลิต" data-preview-image="images/manual/m05-06-formula-form.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 10 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>แยกรายการผลิตกับบรรจุภัณฑ์ในหน้าส่วนประกอบ</li><li class="fragment fade-up"><span class="num">2</span>สร้างสูตรใหม่ ตั้ง Factor และ Standard loss</li><li class="fragment fade-up"><span class="num">3</span>หาสูตรที่เพิ่งสร้างในรายการสูตร</li><li class="fragment fade-up"><span class="num">4</span>เปิดลำดับห้องของยาดมและพิมเสนน้ำ</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 10 · Workshop · หน้าจอที่ 34 · ส่วนประกอบสูตรผลิตสินค้า · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-04-productformular.png" alt="หน้าจอที่ 34 ส่วนประกอบสูตรผลิตสินค้า" data-preview-image="images/manual/m05-04-productformular.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 10 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>สูตรใหม่ปรากฏในรายการ และน้ำหนักเปลี่ยนตาม Factor</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าสินค้ายังไม่มีส่วนประกอบ ตารางน้ำหนักจะว่าง และยังสร้างแผนไม่ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 10 · ตรวจผล · หน้าจอที่ 37 · ห้องในกระบวนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-07-process-rooms.png" alt="หน้าจอที่ 37 ห้องในกระบวนการผลิต" data-preview-image="images/manual/m05-07-process-rooms.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 11</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 11</p>
+            <div class="chapter-no rise">11</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">สร้างแผน จองวัตถุดิบ และส่งอนุมัติ</h1>
+            <p class="muted rise">ผู้วางแผนผลิต · หน้าจอ 31</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 11</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">สร้างแผน จองวัตถุดิบ และส่งอนุมัติ</h2>
+              <div class="pills rise"><span class="pill">ผู้วางแผนผลิต</span><span class="pill">หน้าจอ 31</span></div>
+              <p class="rise">สร้างแผนได้เลข Lot จองวัตถุดิบ และส่งอนุมัติ</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 11 · หน้าจอที่ 31 · แผนการผลิตประจำวัน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-01-daily-plan.png" alt="หน้าจอที่ 31 แผนการผลิตประจำวัน" data-preview-image="images/manual/m05-01-daily-plan.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 11 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>กดสร้างแผนการผลิตใหม่ 1 รายการเมื่อตารางเทียบสต็อกพอครบ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>สร้างแผนได้เลข Lot จองวัตถุดิบ และส่งอนุมัติ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 11 · สาธิต · หน้าจอที่ 31 · สร้างแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-01-daily-plan-create.png" alt="หน้าจอที่ 31 สร้างแผนการผลิต" data-preview-image="images/manual/m05-01-daily-plan-create.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 11 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>กดสร้างแผนการผลิตใหม่ แล้วเลือกกระบวนการ สินค้า สูตร และวันที่</li><li class="fragment fade-up"><span class="num">2</span>อ่านตารางความต้องการวัตถุดิบเทียบกับสต็อกก่อนบันทึก</li><li class="fragment fade-up"><span class="num">3</span>กดจองวัตถุดิบของ Lot นั้น</li><li class="fragment fade-up"><span class="num">4</span>เปิดตารางจองห้อง</li><li class="fragment fade-up"><span class="num">5</span>กดส่งอนุมัติและเลือกผู้อนุมัติ</li><li class="fragment fade-up"><span class="num">6</span>ลองสร้างแผนเมื่อสต็อกไม่พอ แล้วอ่านยอดขาดสีแดง</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 11 · Workshop · หน้าจอที่ 31 · สร้างแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-01-daily-plan-create.png" alt="หน้าจอที่ 31 สร้างแผนการผลิต" data-preview-image="images/manual/m05-01-daily-plan-create.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 11 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>มี Lot และส่งอนุมัติแล้ว และบอกได้ว่าทำไมแผนที่สองบันทึกไม่ได้</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>แผนที่ยังไม่อนุมัติหรือยังไม่จองวัตถุดิบ ยังเริ่มงานในห้องผลิตบางขั้นตอนไม่ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 11 · ตรวจผล · หน้าจอที่ 31 · แผนการผลิตประจำวัน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-01-daily-plan.png" alt="หน้าจอที่ 31 แผนการผลิตประจำวัน" data-preview-image="images/manual/m05-01-daily-plan.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 12</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 12</p>
+            <div class="chapter-no rise">12</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ห้องผลิต eBR และปิดงานในห้อง</h1>
+            <p class="muted rise">พนักงานห้องผลิต และหัวหน้ากะ · หน้าจอ 38, 39, 40</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 12</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ห้องผลิต eBR และปิดงานในห้อง</h2>
+              <div class="pills rise"><span class="pill">พนักงานห้องผลิต และหัวหน้ากะ</span><span class="pill">หน้าจอ 38, 39, 40</span></div>
+              <p class="rise">เลือก Lot กดตกลง กรอกบันทึกการผลิต ปิดงาน และลงผลตรวจ</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 12 · หน้าจอที่ 40 · ห้องปฏิบัติการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-10-workcenter-info.png" alt="หน้าจอที่ 40 ห้องปฏิบัติการผลิต" data-preview-image="images/manual/m05-10-workcenter-info.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 12 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เปิดห้องชั่งจากแผนภาพยาดม เลือกสินค้าผลิตล๊อตที่ แล้วกดตกลง</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>เลือก Lot กดตกลง กรอกบันทึกการผลิต ปิดงาน และลงผลตรวจ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 12 · สาธิต · หน้าจอที่ 38 · แผนภาพกระบวนการผลิตยาดม · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-08-workcenter-flow.png" alt="หน้าจอที่ 38 แผนภาพกระบวนการผลิตยาดม" data-preview-image="images/manual/m05-08-workcenter-flow.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 12 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>เข้าห้องจากแผนภาพที่ตรงกับสินค้า</li><li class="fragment fade-up"><span class="num">2</span>เลือก Lot แล้วกดตกลง</li><li class="fragment fade-up"><span class="num">3</span>ถ้ามีแถบจองห้อง ให้บันทึกเวลาก่อนเริ่มงาน</li><li class="fragment fade-up"><span class="num">4</span>เลือกผู้ดำเนินงานและผู้ตรวจสอบ</li><li class="fragment fade-up"><span class="num">5</span>กดเริ่มทำงาน กรอกเอกสาร แล้วกดเสร็จสิ้น</li><li class="fragment fade-up"><span class="num">6</span>ผู้ตรวจสอบกดผ่าน</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 12 · Workshop · หน้าจอที่ 40 · ห้องปฏิบัติการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-10-workcenter-info.png" alt="หน้าจอที่ 40 ห้องปฏิบัติการผลิต" data-preview-image="images/manual/m05-10-workcenter-info.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 12 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>งานในห้องเสร็จสิ้นและผ่าน และกดตกลงทุกครั้งหลังเปลี่ยน Lot</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ห้ามกดผ่านก่อนกรอกเอกสาร eBR ครบ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 12 · ตรวจผล · หน้าจอที่ 40 · ห้องปฏิบัติการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-10-workcenter-info.png" alt="หน้าจอที่ 40 ห้องปฏิบัติการผลิต" data-preview-image="images/manual/m05-10-workcenter-info.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 13</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 13</p>
+            <div class="chapter-no rise">13</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">อนุมัติแผน และแจ้งยกเลิก</h1>
+            <p class="muted rise">หัวหน้าหรือผู้จัดการที่ได้รับมอบหมาย · หน้าจอ 32, 33</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 13</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">อนุมัติแผน และแจ้งยกเลิก</h2>
+              <div class="pills rise"><span class="pill">หัวหน้าหรือผู้จัดการที่ได้รับมอบหมาย</span><span class="pill">หน้าจอ 32, 33</span></div>
+              <p class="rise">อนุมัติหรือไม่อนุมัติแผน และส่งคำขอยกเลิกพร้อมเหตุผล</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 13 · หน้าจอที่ 32 · อนุมัติแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-02-plan-approvals.png" alt="หน้าจอที่ 32 อนุมัติแผนการผลิต" data-preview-image="images/manual/m05-02-plan-approvals.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 13 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เปิดรายการรออนุมัติ แล้วอนุมัติ 1 รายการ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>อนุมัติหรือไม่อนุมัติแผน และส่งคำขอยกเลิกพร้อมเหตุผล</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 13 · สาธิต · หน้าจอที่ 32 · อนุมัติแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-02-plan-approvals.png" alt="หน้าจอที่ 32 อนุมัติแผนการผลิต" data-preview-image="images/manual/m05-02-plan-approvals.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 13 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>อนุมัติ Lot จากบทที่ 11</li><li class="fragment fade-up"><span class="num">2</span>อีกรายการให้ไม่อนุมัติพร้อมเหตุผล</li><li class="fragment fade-up"><span class="num">3</span>ส่งคำขอยกเลิก Lot ที่ยังเปิดอยู่</li><li class="fragment fade-up"><span class="num">4</span>ตรวจประวัติการแจ้งยกเลิก</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 13 · Workshop · หน้าจอที่ 33 · แจ้งขอยกเลิกแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-03-cancellation-request.png" alt="หน้าจอที่ 33 แจ้งขอยกเลิกแผนการผลิต" data-preview-image="images/manual/m05-03-cancellation-request.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 13 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>สถานะแผนเปลี่ยนตามการตัดสิน และคำขอยกเลิกมีเหตุผลครบ</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้ารายการไม่ขึ้นในหน้าอนุมัติ ให้ตรวจว่าเลือกชื่อผู้อนุมัติถูกคนหรือไม่</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 13 · ตรวจผล · หน้าจอที่ 32 · อนุมัติแผนการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-02-plan-approvals.png" alt="หน้าจอที่ 32 อนุมัติแผนการผลิต" data-preview-image="images/manual/m05-02-plan-approvals.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 14</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 14</p>
+            <div class="chapter-no rise">14</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ระบบเอกสารและการอนุมัติ</h1>
+            <p class="muted rise">QA และควบคุมเอกสาร · หน้าจอ 12 ถึง 20</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 14</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ระบบเอกสารและการอนุมัติ</h2>
+              <div class="pills rise"><span class="pill">QA และควบคุมเอกสาร</span><span class="pill">หน้าจอ 12 ถึง 20</span></div>
+              <p class="rise">สร้างเอกสาร ส่งอนุมัติ ตีกลับ และติดตามว่าเอกสารค้างที่ใคร</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 14 · หน้าจอที่ 16 · สร้างเอกสารและดูตัวอย่าง PDF · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-05-document-generate.png" alt="หน้าจอที่ 16 สร้างเอกสารและดูตัวอย่าง PDF" data-preview-image="images/manual/m02-05-document-generate.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 14 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>สร้างเอกสาร 1 ฉบับ แล้วส่งเข้าขั้นอนุมัติ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>สร้างเอกสาร ส่งอนุมัติ ตีกลับ และติดตามว่าเอกสารค้างที่ใคร</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 14 · สาธิต · หน้าจอที่ 16 · สร้างเอกสารและดูตัวอย่าง PDF · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-05-document-generate.png" alt="หน้าจอที่ 16 สร้างเอกสารและดูตัวอย่าง PDF" data-preview-image="images/manual/m02-05-document-generate.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 14 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>ตรวจว่าฟิลด์ของเทมเพลตครบ</li><li class="fragment fade-up"><span class="num">2</span>สร้างเอกสาร กดดึงข้อมูล และตรวจตัวอย่าง PDF</li><li class="fragment fade-up"><span class="num">3</span>กำหนดผู้รับผิดชอบครบ 3 ขั้น แล้วขออนุมัติ</li><li class="fragment fade-up"><span class="num">4</span>ผู้ทบทวนกดตีกลับพร้อมเหตุผล 1 ครั้ง</li><li class="fragment fade-up"><span class="num">5</span>แก้แล้วส่งใหม่จนอนุมัติ</li><li class="fragment fade-up"><span class="num">6</span>เปิดหน้าขั้นตอนตรวจสอบเอกสาร</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 14 · Workshop · หน้าจอที่ 17 · อนุมัติเอกสาร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-06-audit-approvals.png" alt="หน้าจอที่ 17 อนุมัติเอกสาร" data-preview-image="images/manual/m02-06-audit-approvals.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 14 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>เอกสารสถานะอนุมัติแล้ว และชี้ได้ว่าหน้าติดตามใช้ดูว่าเอกสารค้างที่ขั้นตอนใด</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้ายังไม่กำหนดผู้รับผิดชอบครบ 3 ขั้น ผู้อนุมัติจะไม่เห็นงานในหน้าอนุมัติเอกสาร</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 14 · ตรวจผล · หน้าจอที่ 20 · ติดตามขั้นตอนตรวจสอบเอกสาร · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m02-09-audit-flow-data.png" alt="หน้าจอที่ 20 ติดตามขั้นตอนตรวจสอบเอกสาร" data-preview-image="images/manual/m02-09-audit-flow-data.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 15</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 15</p>
+            <div class="chapter-no rise">15</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">ปล่อย FG และความปลอดภัยผลิตภัณฑ์</h1>
+            <p class="muted rise">QA · หน้าจอ 46 ถึง 52</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 15</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">ปล่อย FG และความปลอดภัยผลิตภัณฑ์</h2>
+              <div class="pills rise"><span class="pill">QA</span><span class="pill">หน้าจอ 46 ถึง 52</span></div>
+              <p class="rise">ปล่อย FG ได้ และบันทึกงานคุณภาพได้ครบ</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 15 · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 15 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>เปิด Lot ในแท็บรอปล่อย FG กดบันทึกยอด กรอกจำนวนจริง ของเสีย และแนบ PDF</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ปล่อย FG ได้ และบันทึกงานคุณภาพได้ครบ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 15 · สาธิต · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 15 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>ตรวจว่า Lot ขึ้นแท็บรอปล่อย FG แล้วหรือยัง ถ้ายังไม่ขึ้นให้กดรีเฟรช</li><li class="fragment fade-up"><span class="num">2</span>บันทึกยอดปล่อย FG ให้ครบและแนบ PDF</li><li class="fragment fade-up"><span class="num">3</span>เปิดแท็บประวัติการปล่อย FG</li><li class="fragment fade-up"><span class="num">4</span>สร้างข้อร้องเรียน แล้วกดบันทึกเอกสารก่อนกลับรายการ</li><li class="fragment fade-up"><span class="num">5</span>เพิ่มรายการเรียกคืน ความเบี่ยงเบน การเปลี่ยนแปลง และ PQR</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 15 · Workshop · หน้าจอที่ 47 · บันทึกข้อร้องเรียน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-02-complaints-add.png" alt="หน้าจอที่ 47 บันทึกข้อร้องเรียน" data-preview-image="images/manual/m08-02-complaints-add.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 15 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>Lot ย้ายไปประวัติการปล่อย FG และรายการคุณภาพค้นกลับมาเจอ</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าไม่แนบ PDF จะบันทึกปล่อย FG ไม่ได้</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 15 · ตรวจผล · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 16</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 16</p>
+            <div class="chapter-no rise">16</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">สิทธิ์ผู้ใช้และบันทึกการใช้งาน</h1>
+            <p class="muted rise">ผู้ดูแลระบบ · หน้าจอ 5 ถึง 11</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 16</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">สิทธิ์ผู้ใช้และบันทึกการใช้งาน</h2>
+              <div class="pills rise"><span class="pill">ผู้ดูแลระบบ</span><span class="pill">หน้าจอ 5 ถึง 11</span></div>
+              <p class="rise">สร้างผู้ใช้ ตั้งสิทธิ์กลุ่ม ปิดใช้งาน และค้นประวัติการแก้ไข</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 16 · หน้าจอที่ 10 · สิทธิ์เมนู · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m01-06-menu-permissions.png" alt="หน้าจอที่ 10 สิทธิ์เมนู" data-preview-image="images/manual/m01-06-menu-permissions.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 16 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>สร้างกลุ่มฝึก แล้วเปิดสิทธิ์ View ให้เพียงบางเมนู และกดบันทึกรายการ</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>สร้างผู้ใช้ ตั้งสิทธิ์กลุ่ม ปิดใช้งาน และค้นประวัติการแก้ไข</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 16 · สาธิต · หน้าจอที่ 10 · สิทธิ์เมนู · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m01-06-menu-permissions.png" alt="หน้าจอที่ 10 สิทธิ์เมนู" data-preview-image="images/manual/m01-06-menu-permissions.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 16 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>สร้างกลุ่มผู้ใช้ฝึก</li><li class="fragment fade-up"><span class="num">2</span>ตั้งสิทธิ์ View อย่างเดียว แล้วกดบันทึกรายการ</li><li class="fragment fade-up"><span class="num">3</span>สร้างผู้ใช้ฝึก แล้วเข้าสู่ระบบเพื่อดูเมนู</li><li class="fragment fade-up"><span class="num">4</span>เปิดหน้าลายเซ็นผู้ใช้ แล้วตรวจว่าผู้ใช้ฝึกยังไม่มีลายเซ็น</li><li class="fragment fade-up"><span class="num">5</span>ปิดใช้งานแทนการลบ</li><li class="fragment fade-up"><span class="num">6</span>ค้นบันทึกการใช้งานของการแก้ไขในวันนี้</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 16 · Workshop · หน้าจอที่ 5 · จัดการผู้ใช้งาน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m01-01-users.png" alt="หน้าจอที่ 5 จัดการผู้ใช้งาน" data-preview-image="images/manual/m01-01-users.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 16 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>ผู้ใช้กลุ่มฝึกเห็นเฉพาะเมนูที่เปิด View</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>สร้างกลุ่มแล้วยังไม่พอ ต้องกดบันทึกรายการในหน้าสิทธิ์เมนู และให้ผู้ใช้เข้าสู่ระบบใหม่</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 16 · ตรวจผล · หน้าจอที่ 6 · ลายเซ็นผู้ใช้ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m01-02-user-signatures.png" alt="หน้าจอที่ 6 ลายเซ็นผู้ใช้" data-preview-image="images/manual/m01-02-user-signatures.png"></figure>
+    </section>
+<section class="chapter-slide" data-transition="zoom">
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 17</span></div>
+          <div class="chapter">
+            <p class="kicker rise">บทที่ 17</p>
+            <div class="chapter-no rise">17</div>
+            <div class="rule rise"></div>
+            <h1 class="rise">Workshop รวม 1 Lot ข้ามแผนก</h1>
+            <p class="muted rise">ทุกสาย ตามบทบาทจริง · หน้าจอ 23, 24, 30, 31, 40, 49</p>
+          </div>
+        </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 17</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">เป้าหมาย</p>
+              <h2 class="rise">Workshop รวม 1 Lot ข้ามแผนก</h2>
+              <div class="pills rise"><span class="pill">ทุกสาย ตามบทบาทจริง</span><span class="pill">หน้าจอ 23, 24, 30, 31, 40, 49</span></div>
+              <p class="rise">ส่งต่องานครบเส้นทางตามคู่มือ และหยุดถูกจุดเมื่อขั้นก่อนหน้ายังไม่เสร็จ</p>
+              <p class="muted rise" style="margin-top:12px">หน้าถัดไปเป็นภาพหน้าจอจากคู่มือผู้ใช้งาน</p>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 17 · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 17 · สาธิต</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">สาธิต</p>
+              <h2 class="rise">วิทยากรทำให้ดูก่อน</h2>
+              <div class="card glass rise"><b>ลงมือบนหน้าจอ</b>ไล่เส้นทางสร้างใบสั่งซื้อ ยืนยันรับสินค้า กักกัน วางแผน ปิดงานห้องผลิต และปล่อย FG</div>
+              <div class="card glass rise" style="margin-top:12px"><b>ผลที่ต้องเห็น</b>ส่งต่องานครบเส้นทางตามคู่มือ และหยุดถูกจุดเมื่อขั้นก่อนหน้ายังไม่เสร็จ</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 17 · สาธิต · หน้าจอที่ 40 · ห้องปฏิบัติการผลิต · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m05-10-workcenter-info.png" alt="หน้าจอที่ 40 ห้องปฏิบัติการผลิต" data-preview-image="images/manual/m05-10-workcenter-info.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 17 · Workshop</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">Workshop</p>
+              <h2 class="rise">ผู้เรียนลงมือทำ</h2>
+              <ul class="clean"><li class="fragment fade-up"><span class="num">1</span>จัดซื้อสร้างใบสั่งซื้อและส่งข้อมูล</li><li class="fragment fade-up"><span class="num">2</span>ผู้รับของยืนยันรับสินค้า</li><li class="fragment fade-up"><span class="num">3</span>คลังนำเข้ากักกัน และ QC กดผ่าน</li><li class="fragment fade-up"><span class="num">4</span>วางแผน จองวัตถุดิบ และส่งอนุมัติ</li><li class="fragment fade-up"><span class="num">5</span>ห้องผลิตกดตกลง ปิดงาน และกดผ่าน</li><li class="fragment fade-up"><span class="num">6</span>QA ปล่อย FG พร้อมแนบ PDF</li></ul>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 17 · Workshop · หน้าจอที่ 30 · กักกันวัตถุดิบ · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m04-04-quarantine.png" alt="หน้าจอที่ 30 กักกันวัตถุดิบ" data-preview-image="images/manual/m04-04-quarantine.png"></figure>
+    </section>
+<section>
+          <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>บทที่ 17 · ตรวจผล</span></div>
+          <div class="split">
+            <div>
+              <p class="kicker rise">ตรวจผล</p>
+              <h2 class="rise">ผ่านเมื่อทำได้แบบนี้</h2>
+              <div class="card glass rise"><b>ผ่านเมื่อ</b>Lot อยู่ในประวัติการปล่อย FG และทุกสายบอกจุดส่งต่องานของตนได้</div>
+              <div class="card glass watch rise" style="margin-top:12px"><b>จุดที่ต้องจับ</b>ถ้าขั้นก่อนหน้ายังไม่เสร็จ ห้ามข้ามไปขั้นถัดไป</div>
+            </div>
+          </div>
+        </section>
+<section class="shot-slide">
+      <p class="shot-label rise">บทที่ 17 · ตรวจผล · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+<section>
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>ปิดการอบรม</span></div>
+      <div class="assess">
+        <div>
+          <p class="kicker rise">ปิดการอบรม</p>
+          <h2 class="rise">แบบทดสอบและเกณฑ์ผ่าน</h2>
+          <ul class="clean"><li><span class="num">1</span>ประเมินด้วยข้อเขียน หรือสอบปฏิบัติบนหน้าจอตามคู่มือ</li><li><span class="num">2</span>เกณฑ์ผ่านตาม SOP การฝึกอบรม คือคะแนนเกิน 80%</li><li><span class="num">3</span>ถ้าไม่ผ่าน ให้ประเมินใหม่ภายใน 7 วัน</li><li><span class="num">4</span>เก็บบันทึกการอบรม รายชื่อ และผลการประเมิน</li></ul>
+        </div>
+      </div>
+    </section>
+<section class="shot-slide">
+      <p class="shot-label rise">ปิดการอบรม · หน้าจอที่ 3 · หน้าหลักแสดงภาพรวมระบบงาน · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/03-dashboard.png" alt="หน้าจอที่ 3 หน้าหลักแสดงภาพรวมระบบงาน" data-preview-image="images/manual/03-dashboard.png"></figure>
+    </section>
+<section data-transition="zoom">
+      <div class="topbar rise"><div class="brand"><img src="images/logo-hongthai.png" alt=""><span>Hongthai PMMS · สไลด์อบรม</span></div><span>จบหลักสูตร</span></div>
+      <div class="cover">
+        <div>
+          <img class="logo rise" src="images/logo-hongthai.png" alt="">
+          <p class="kicker rise">จบหลักสูตร</p>
+          <h1 class="rise">กลับไปทำงานด้วยลำดับที่ถูกต้อง</h1>
+          <p class="muted rise">ถ้าขั้นก่อนหน้ายังไม่เสร็จ ให้หยุดและส่งต่อให้ผู้รับผิดชอบ</p>
+        </div>
+      </div>
+    </section>
+<section class="shot-slide">
+      <p class="shot-label rise">จบหลักสูตร · หน้าจอที่ 49 · กระบวนการปล่อย FG · คลิกภาพเพื่อขยาย</p>
+      <figure class="shot rise"><img src="images/manual/m08-04-fg-release.png" alt="หน้าจอที่ 49 กระบวนการปล่อย FG" data-preview-image="images/manual/m08-04-fg-release.png"></figure>
+    </section>
+    </div>
+  </div>
+  <script src="vendor/reveal/reveal.js"></script>
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="js/deck.js?v=gates4"></script>
+</body>
+</html>
