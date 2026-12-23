@@ -46,6 +46,7 @@
   if (!reduce) tick();
 
   let gateTween = null;
+  let coverTween = null;
 
   function countTo(node, value) {
     if (!node) return;
@@ -190,9 +191,59 @@
     }
   }
 
+  function animateCover(slide) {
+    if (coverTween) {
+      coverTween.kill();
+      coverTween = null;
+    }
+    const cover = document.querySelector("section.cover-slide");
+    if (cover && (!slide || !slide.classList.contains("cover-slide"))) {
+      cover.classList.remove("is-animating");
+      if (typeof gsap !== "undefined") {
+        gsap.set(cover.querySelectorAll(".cover-stage, .cover-logo, .kicker, h1, .cover-sub, .cover-support, .cover-sweep"), { clearProps: "opacity,transform,filter" });
+      }
+    }
+    if (!slide || !slide.classList.contains("cover-slide")) return;
+    const stage = slide.querySelector(".cover-stage");
+    const depth = slide.querySelector(".cover-depth");
+    const sweep = slide.querySelector(".cover-sweep");
+    const logo = slide.querySelector(".cover-logo");
+    const kicker = slide.querySelector(".kicker");
+    const title = slide.querySelector("h1");
+    const sub = slide.querySelector(".cover-sub");
+    const support = slide.querySelectorAll(".cover-support");
+    if (reduce || typeof gsap === "undefined") {
+      slide.classList.remove("is-animating");
+      return;
+    }
+    slide.classList.add("is-animating");
+    gsap.set(stage, { opacity: 0, scale: 1.08, transformOrigin: "50% 50%" });
+    gsap.set(depth, { x: 0, y: 0 });
+    gsap.set([logo, kicker, title, sub], { opacity: 0 });
+    gsap.set(support, { opacity: 0, y: 18 });
+    gsap.set(sweep, { xPercent: -140, opacity: 0 });
+    coverTween = gsap.timeline({
+      onComplete: () => slide.classList.remove("is-animating"),
+    });
+    coverTween.to(stage, { opacity: 1, scale: 1, duration: 1, ease: "power2.out" }, 0);
+    coverTween.fromTo(
+      logo,
+      { opacity: 0, scale: 0.88, filter: "drop-shadow(0 0 0 rgba(34, 211, 238, 0))" },
+      { opacity: 1, scale: 1, filter: "drop-shadow(0 0 22px rgba(34, 211, 238, 0.55))", duration: 0.9, ease: "power2.out" },
+      1
+    );
+    coverTween.fromTo(kicker, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 2);
+    coverTween.fromTo(title, { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.85, ease: "power3.out" }, 2.35);
+    coverTween.fromTo(sub, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.7, ease: "power2.out" }, 4);
+    coverTween.fromTo(support, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.7, stagger: 0.14, ease: "power2.out" }, 5);
+    coverTween.fromTo(sweep, { xPercent: -140, opacity: 0 }, { xPercent: 160, opacity: 0.85, duration: 1.5, ease: "power1.inOut" }, 5.2);
+    coverTween.to(sweep, { opacity: 0, duration: 0.3 }, 6.6);
+  }
+
   function animateSlide(slide) {
     animateGates(slide);
-    if (!slide || reduce || typeof gsap === "undefined") return;
+    animateCover(slide);
+    if (!slide || slide.classList.contains("cover-slide") || reduce || typeof gsap === "undefined") return;
     const bits = slide.querySelectorAll(".rise");
     if (!bits.length) return;
     gsap.fromTo(
@@ -274,6 +325,17 @@
       demo.classList.add("is-ready");
       demo.querySelector("[data-lot-state]").textContent = "เลือก Lot และกดตกลงแล้ว";
     }
+  });
+
+  document.addEventListener("mousemove", (event) => {
+    if (reduce) return;
+    const slide = document.querySelector("section.cover-slide.present");
+    if (!slide) return;
+    const depth = slide.querySelector(".cover-depth");
+    if (!depth) return;
+    const x = (event.clientX / window.innerWidth - 0.5) * 16;
+    const y = (event.clientY / window.innerHeight - 0.5) * 10;
+    depth.style.transform = "translate3d(" + x + "px, " + y + "px, 0)";
   });
 
   document.addEventListener("keydown", (event) => {
